@@ -128,25 +128,6 @@ public class BurgerTest {
             assertTrue(receiptLower.contains("filling"));
             assertTrue(receiptLower.contains("price: 230")); // 100*2 + 30
 
-           /* // ВЫВЕДЕМ ЧЕК С КОДАМИ СИМВОЛОВ
-            System.out.println("=== ВАЖНО: Вывод чека с escape-символами ===");
-            System.out.println(receipt.replace("\n", "\\n").replace("\r", "\\r"));
-            System.out.println("=== КОНЕЦ ВЫВОДА ===");
-
-            // Проверки
-            assertTrue("Должен содержать первую булочку",
-                    receipt.contains("(==== Белая булочка ====)"));
-            assertTrue("Должен содержать filling котлета",
-                    receipt.contains("= filling Котлета ="));
-            assertTrue("Должен содержать sauce майонез",
-                    receipt.contains("= sauce майонез ="));
-            assertTrue("Должен содержать вторую булочку",
-                    receipt.contains("(==== Белая булочка ====)"));
-            assertTrue("Должен содержать Price: 230,000000",
-                    receipt.contains("Price: 230,000000"));
-
-            */
         }
-
     }
 
